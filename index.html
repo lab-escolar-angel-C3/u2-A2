@@ -1,0 +1,1078 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HiFi Sounds – Música de Alta Fidelidad</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css"
+    />
+    <style>
+      .album-hero {
+        position: relative;
+        border-radius: 0.5rem;
+        overflow: hidden;
+        padding: 2rem;
+        color: #fff;
+      }
+      .album-hero .album-bg {
+        position: absolute;
+        inset: 0;
+        background-size: cover;
+        background-position: center;
+        filter: blur(12px) brightness(0.45);
+        transform: scale(1.1);
+        z-index: 0;
+      }
+      .album-hero .album-content {
+        position: relative;
+        z-index: 1;
+      }
+      .fmt-badge {
+        font-size: 0.75rem;
+        background: rgba(255, 255, 255, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        padding: 0.2rem 0.55rem;
+        border-radius: 2rem;
+      }
+      .fact-row {
+        display: flex;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+        font-size: 0.85rem;
+      }
+      .fact-row span {
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 0.3rem;
+        padding: 0.2rem 0.55rem;
+      }
+      .tier-best {
+        border-left: 4px solid #ffd700;
+      }
+      .tier-high {
+        border-left: 4px solid #6bc5f8;
+      }
+      .tier-mid {
+        border-left: 4px solid #adb5bd;
+      }
+    </style>
+  </head>
+  <body class="bg-black">
+    <header class="bg-dark text-white py-4">
+      <div class="container">
+        <h1 class="mb-0">🎵 HiFi Sounds</h1>
+        <p class="mb-0 text-secondary">
+          Tu guía de música en alta fidelidad · Formatos lossless · Audio sin
+          compromisos
+        </p>
+      </div>
+    </header>
+
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark border-top border-secondary sticky-top"
+    >
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="#que-es">¿Qué es HiFi?</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#formatos">Formatos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#reproductor">Reproductor</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#streaming">Streaming</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#articulos">Artículos</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-warning"
+                href="https://www.hdtracks.com"
+                target="_blank"
+                >Tienda HiFi ↗</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-5 text-light">
+      <!-- 01 — ¿Qué es HiFi? -->
+      <section id="que-es" class="mb-5">
+        <p class="text-muted small fw-bold text-uppercase">01 — Introducción</p>
+        <h2 class="mb-4">¿Qué es la música de alta fidelidad?</h2>
+        <div class="row g-4 align-items-center">
+          <div class="col-md-6">
+            <p class="lead">
+              La música de <strong>alta fidelidad (HiFi)</strong> busca
+              reproducir el sonido lo más cerca posible a como fue grabado en
+              estudio, sin pérdidas de información ni compresión.
+            </p>
+            <p>
+              A diferencia del MP3 o el streaming convencional, los formatos
+              lossless como <strong>FLAC, ALAC, WAV o DSD</strong> preservan el
+              100% de los datos originales.
+            </p>
+            <ul class="list-group list-group-flush">
+              <li
+                class="list-group-item bg-transparent border-secondary text-light"
+              >
+                🔊 Frecuencias de muestreo: 44.1 kHz hasta 384 kHz
+              </li>
+              <li
+                class="list-group-item bg-transparent border-secondary text-light"
+              >
+                🎚️ Profundidad de bits: 16, 24 o 32 bits
+              </li>
+              <li
+                class="list-group-item bg-transparent border-secondary text-light"
+              >
+                ✅ Sin compresión con pérdida de datos
+              </li>
+              <li
+                class="list-group-item bg-transparent border-secondary text-light"
+              >
+                🔌 Compatible con amplificadores y DACs de calidad
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <img
+              src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=85"
+              alt="Equipo de audio HiFi"
+              class="img-fluid rounded shadow"
+            />
+            <p class="text-secondary small mt-2">
+              Equipo HiFi de referencia — DAC, amplificador y auriculares de
+              alta gama
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 — Formatos -->
+      <section id="formatos" class="mb-5">
+        <p class="text-muted small fw-bold text-uppercase">02 — Estándares</p>
+        <h2 class="mb-4">Formatos de audio lossless</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article
+              class="card h-100 shadow-sm bg-dark text-light border-secondary"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500&q=80"
+                class="card-img-top"
+                alt="FLAC"
+                style="height: 160px; object-fit: cover"
+              />
+              <div class="card-body">
+                <span class="badge bg-success mb-2">LOSSLESS</span>
+                <h3 class="card-title h5">FLAC</h3>
+                <p class="card-text small">
+                  Free Lossless Audio Codec. El más popular del mundo HiFi.
+                  Comprime sin pérdidas y es compatible con casi cualquier
+                  reproductor moderno.
+                </p>
+                <ul class="list-unstyled small text-muted">
+                  <li>📌 Hasta 32bit / 384kHz</li>
+                  <li>📌 ~20–80 MB/canción</li>
+                  <li>📌 Open source</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article
+              class="card h-100 shadow-sm bg-dark text-light border-secondary"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?w=500&q=80"
+                class="card-img-top"
+                alt="WAV"
+                style="height: 160px; object-fit: cover"
+              />
+              <div class="card-body">
+                <span class="badge bg-primary mb-2">SIN COMPRESIÓN</span>
+                <h3 class="card-title h5">WAV / AIFF</h3>
+                <p class="card-text small">
+                  Formatos sin compresión alguna. Máxima compatibilidad con
+                  software profesional. Preferido en estudios y entornos de
+                  producción musical.
+                </p>
+                <ul class="list-unstyled small text-muted">
+                  <li>📌 Hasta 32bit / 384kHz</li>
+                  <li>📌 ~50–200 MB/canción</li>
+                  <li>📌 Estudio pro</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article
+              class="card h-100 shadow-sm bg-dark text-light border-secondary"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500&q=80"
+                class="card-img-top"
+                alt="ALAC"
+                style="height: 160px; object-fit: cover"
+              />
+              <div class="card-body">
+                <span class="badge bg-secondary mb-2">APPLE</span>
+                <h3 class="card-title h5">ALAC</h3>
+                <p class="card-text small">
+                  Apple Lossless Audio Codec. Equivalente al FLAC pero
+                  optimizado para el ecosistema Apple. Nativo en iPhone, Mac y
+                  Apple Music.
+                </p>
+                <ul class="list-unstyled small text-muted">
+                  <li>📌 Hasta 24bit / 192kHz</li>
+                  <li>📌 ~20–70 MB/canción</li>
+                  <li>📌 Ecosistema Apple</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article
+              class="card h-100 shadow-sm bg-dark text-light border-secondary"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80"
+                class="card-img-top"
+                alt="DSD"
+                style="height: 160px; object-fit: cover"
+              />
+              <div class="card-body">
+                <span class="badge bg-warning text-dark mb-2">AUDIÓFILO</span>
+                <h3 class="card-title h5">DSD / SACD</h3>
+                <p class="card-text small">
+                  Direct Stream Digital. El estándar más alto del audio digital,
+                  usado en grabaciones audiófilo de referencia y ediciones
+                  especiales de colección.
+                </p>
+                <ul class="list-unstyled small text-muted">
+                  <li>📌 DSD64 a DSD512</li>
+                  <li>📌 +500 MB/canción</li>
+                  <li>📌 Referencia absoluta</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article
+              class="card h-100 shadow-sm bg-dark text-light border-secondary"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500&q=80"
+                class="card-img-top"
+                alt="AVIF"
+                style="height: 160px; object-fit: cover"
+              />
+              <div class="card-body">
+                <span class="badge bg-info text-dark mb-2">IMAGEN</span>
+                <h3 class="card-title h5">AVIF</h3>
+                <p class="card-text small">
+                  AV1 Image Format. Se usa en contenedores multimedia modernos
+                  con compresión avanzada de nueva generación y soporte HDR
+                  nativo.
+                </p>
+                <ul class="list-unstyled small text-muted">
+                  <li>📌 Formato multimedia</li>
+                  <li>📌 Alta compresión</li>
+                  <li>📌 HDR nativo</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tabla comparativa -->
+        <div class="mt-5">
+          <h3 class="mb-3">Comparativa de formatos de audio</h3>
+          <div class="table-responsive">
+            <table
+              class="table table-bordered table-hover table-sm align-middle"
+            >
+              <thead class="table-dark border-secondary">
+                <tr>
+                  <th>Característica</th>
+                  <th class="table-danger">MP3</th>
+                  <th>AAC</th>
+                  <th class="table-success">FLAC</th>
+                  <th class="table-success">WAV / AIFF</th>
+                  <th class="table-success">ALAC</th>
+                  <th class="table-warning">DSD / SACD</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="fw-bold">Compresión</td>
+                  <td class="table-danger">Con pérdida</td>
+                  <td>Con pérdida</td>
+                  <td class="table-success">Sin pérdida</td>
+                  <td class="table-success">Sin compresión</td>
+                  <td class="table-success">Sin pérdida</td>
+                  <td class="table-warning">Bitstream directo</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">Calidad</td>
+                  <td class="table-danger">Media</td>
+                  <td>Media-alta</td>
+                  <td class="table-success">Máxima</td>
+                  <td class="table-success">Máxima</td>
+                  <td class="table-success">Máxima</td>
+                  <td class="table-warning">Referencia</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">Tamaño típico</td>
+                  <td class="table-danger">3–5 MB</td>
+                  <td>3–6 MB</td>
+                  <td class="table-success">20–80 MB</td>
+                  <td class="table-success">50–200 MB</td>
+                  <td class="table-success">20–70 MB</td>
+                  <td class="table-warning">500+ MB</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">Bits</td>
+                  <td class="table-danger">8–16 bit</td>
+                  <td>16 bit</td>
+                  <td class="table-success">16–32 bit</td>
+                  <td class="table-success">16–32 bit</td>
+                  <td class="table-success">16–24 bit</td>
+                  <td class="table-warning">1-bit / DSD</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">Sample Rate máx.</td>
+                  <td class="table-danger">48 kHz</td>
+                  <td>96 kHz</td>
+                  <td class="table-success">384 kHz</td>
+                  <td class="table-success">384 kHz</td>
+                  <td class="table-success">192 kHz</td>
+                  <td class="table-warning">DSD512 (22.5 MHz)</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">Ideal para</td>
+                  <td class="table-danger">Bajo almacenamiento</td>
+                  <td>Streaming móvil</td>
+                  <td class="table-success">Colección HiFi</td>
+                  <td class="table-success">Producción musical</td>
+                  <td class="table-success">Usuarios Apple</td>
+                  <td class="table-warning">Audiófilos</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 — Reproductor -->
+      <section id="reproductor" class="mb-5">
+        <p class="text-muted small fw-bold text-uppercase">03 — Escucha</p>
+        <h2 class="mb-4">🎧 Muestras de audio WAV</h2>
+
+        <div class="d-flex flex-column gap-4">
+          <!-- Michael Jackson -->
+          <article class="album-hero rounded shadow">
+            <div
+              class="album-bg"
+              style="background-image: url(&quot;images/Thriller.jpg&quot;)"
+            ></div>
+            <div class="album-content">
+              <div class="row g-3 align-items-start">
+                <div class="col-auto">
+                  <img
+                    src="images/Thriller.jpg"
+                    alt="Thriller"
+                    style="
+                      width: 110px;
+                      height: 110px;
+                      object-fit: cover;
+                      border-radius: 0.4rem;
+                    "
+                  />
+                </div>
+                <div class="col">
+                  <p class="mb-1 small opacity-75">Michael Jackson</p>
+                  <h4 class="mb-1">Human Nature</h4>
+                  <p class="mb-2 small">
+                    <em>Thriller</em> (1982) &nbsp;<span class="fmt-badge"
+                      >WAV 24bit / 176kHz</span
+                    >
+                  </p>
+                  <p class="small mb-2">
+                    El álbum más vendido de la historia con más de 70 millones
+                    de copias. Producido por Quincy Jones en Westlake Audio. La
+                    edición remasterizada preserva íntegramente los
+                    sintetizadores Yamaha DX7 y cuerdas orquestales en vivo.
+                  </p>
+                  <div class="fact-row mb-3">
+                    <span>Estudio: Westlake Audio, LA</span>
+                    <span>Productor: Quincy Jones</span>
+                    <span>Guitarra: Steve Lukather (Toto)</span>
+                    <span>WAV sin compresión · 176kHz</span>
+                  </div>
+                  <div class="mb-2">
+                    <a
+                      href="https://www.hdtracks.com/#/album/6716e2a0167eda7d46227dbf"
+                      target="_blank"
+                      class="btn btn-sm btn-outline-light"
+                      >Comprar en HDtracks ↗</a
+                    >
+                  </div>
+                  <iframe
+                    src="https://1drv.ms/u/c/f6ecf769ff366e77/IQQnuR--YxQkTJ8erPGtkrwWAbvBaduDwkkoISUhpi8XIwg"
+                    width="100%"
+                    height="120"
+                    frameborder="0"
+                    scrolling="no"
+                    class="mt-1"
+                  >
+                  </iframe>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Fleetwood Mac -->
+          <article class="album-hero rounded shadow">
+            <div
+              class="album-bg"
+              style="background-image: url(&quot;images/Rumours.jpg&quot;)"
+            ></div>
+            <div class="album-content">
+              <div class="row g-3 align-items-start">
+                <div class="col-auto">
+                  <img
+                    src="images/Rumours.jpg"
+                    alt="Rumours"
+                    style="
+                      width: 110px;
+                      height: 110px;
+                      object-fit: cover;
+                      border-radius: 0.4rem;
+                    "
+                  />
+                </div>
+                <div class="col">
+                  <p class="mb-1 small opacity-75">Fleetwood Mac</p>
+                  <h4 class="mb-1">Dreams</h4>
+                  <p class="mb-2 small">
+                    <em>Rumours</em> (1977) &nbsp;<span class="fmt-badge"
+                      >WAV 24bit / 96kHz</span
+                    >
+                  </p>
+                  <p class="small mb-2">
+                    Grabado mientras todos los miembros atravesaban rupturas
+                    amorosas entre sí. Compuesta por Stevie Nicks en una sola
+                    sentada, fue el único #1 del grupo en EE.UU. La edición WAV
+                    192kHz supervisada por Ken Caillat revela detalles de
+                    batería y bajo que el CD no podía capturar.
+                  </p>
+                  <div class="fact-row mb-3">
+                    <span>Estudio: Record Plant, Sausalito</span>
+                    <span>Grammy Álbum del Año 1978</span>
+                    <span>Viral en TikTok 2020</span>
+                    <span>WAV sin compresión · 192kHz</span>
+                  </div>
+                  <div class="mb-2">
+                    <a
+                      href="https://www.hdtracks.com/#/album/5dc2715130ef7e80be96256a"
+                      target="_blank"
+                      class="btn btn-sm btn-outline-light"
+                      >Comprar en HDtracks ↗</a
+                    >
+                  </div>
+                  <iframe
+                    src="https://1drv.ms/u/c/f6ecf769ff366e77/IQQ-_r_IWjibSZ6wnfuC5y-8ATwKTpfIB1TMPWJSX5WcTf8"
+                    width="100%"
+                    height="120"
+                    frameborder="0"
+                    scrolling="no"
+                    class="mt-1"
+                  >
+                  </iframe>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- The Weeknd -->
+          <article class="album-hero rounded shadow">
+            <div
+              class="album-bg"
+              style="
+                background-image: url(&quot;images/Beauty\ Behind\ The\ Madness.jpg&quot;);
+              "
+            ></div>
+            <div class="album-content">
+              <div class="row g-3 align-items-start">
+                <div class="col-auto">
+                  <img
+                    src="images/Beauty Behind The Madness.jpg"
+                    alt="Beauty Behind the Madness"
+                    style="
+                      width: 110px;
+                      height: 110px;
+                      object-fit: cover;
+                      border-radius: 0.4rem;
+                    "
+                  />
+                </div>
+                <div class="col">
+                  <p class="mb-1 small opacity-75">The Weeknd</p>
+                  <h4 class="mb-1">
+                    Losers <small class="opacity-75">feat. Labrinth</small>
+                  </h4>
+                  <p class="mb-2 small">
+                    <em>Beauty Behind the Madness</em> (2015) &nbsp;<span
+                      class="fmt-badge"
+                      >WAV 16bit / 44.1kHz</span
+                    >
+                  </p>
+                  <p class="small mb-2">
+                    Marcó el salto definitivo de Abel Tesfaye al mainstream
+                    global, debutando en el #1 del Billboard 200. Losers,
+                    co-producida con Labrinth, combina orquestaciones sinfónicas
+                    con electrónica oscura: una meditación sobre el éxito vacío
+                    y la identidad rota.
+                  </p>
+                  <div class="fact-row mb-3">
+                    <span>Estudio: LA y Toronto</span>
+                    <span>Grammy: Mejor Álbum Urbano 2016</span>
+                    <span>Singles #1: Can't Feel My Face · The Hills</span>
+                  </div>
+                  <div class="mb-2">
+                    <a
+                      href="https://www.hdtracks.com/#/album/5df241950bee25c09bc1b3cf"
+                      target="_blank"
+                      class="btn btn-sm btn-outline-light"
+                      >Comprar en HDtracks ↗</a
+                    >
+                  </div>
+                  <iframe
+                    src="https://1drv.ms/u/c/f6ecf769ff366e77/IQTohn2hjxDnRbgl1UO52g6hAf_dcSaodWceTpOiUf58l3g"
+                    width="100%"
+                    height="120"
+                    frameborder="0"
+                    scrolling="no"
+                    class="mt-1"
+                  >
+                  </iframe>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Joji -->
+          <article class="album-hero rounded shadow">
+            <div
+              class="album-bg"
+              style="background-image: url(&quot;images/Nectar.webp&quot;)"
+            ></div>
+            <div class="album-content">
+              <div class="row g-3 align-items-start">
+                <div class="col-auto">
+                  <img
+                    src="images/Nectar.webp"
+                    alt="Nectar"
+                    style="
+                      width: 110px;
+                      height: 110px;
+                      object-fit: cover;
+                      border-radius: 0.4rem;
+                    "
+                  />
+                </div>
+                <div class="col">
+                  <p class="mb-1 small opacity-75">Joji</p>
+                  <h4 class="mb-1">Run</h4>
+                  <p class="mb-2 small">
+                    <em>Nectar</em> (2020) &nbsp;<span class="fmt-badge"
+                      >WAV 16bit / 44.1kHz</span
+                    >
+                  </p>
+                  <p class="small mb-2">
+                    George Miller pasó de creador viral a referente del R&B
+                    alternativo de su generación. Run cierra el disco como una
+                    balada construida sobre cuerdas frágiles y voz susurrada:
+                    habla de alejarse de quien ya no puede sostenerte. El
+                    videoclip rodado en Japón amplificó su alcance globalmente.
+                  </p>
+                  <div class="fact-row mb-3">
+                    <span>Sello: 88rising / Empire</span>
+                    <span>+300M streams en Spotify</span>
+                    <span>#1 iTunes en 20+ países</span>
+                    <span>Colabs: Diplo · Lil Yachty · Omar Apollo</span>
+                  </div>
+                  <div class="mb-2">
+                    <a
+                      href="https://www.hdtracks.com/#/album/5f6ae366af280187a5ec0989"
+                      target="_blank"
+                      class="btn btn-sm btn-outline-light"
+                      >Comprar en HDtracks ↗</a
+                    >
+                  </div>
+                  <iframe
+                    src="https://1drv.ms/u/c/f6ecf769ff366e77/IQS7fyLVx0q1Trfxt8RLKK9iAeZOTd8DUDcISrdRSjVvBTA"
+                    width="100%"
+                    height="120"
+                    frameborder="0"
+                    scrolling="no"
+                    class="mt-1"
+                  >
+                  </iframe>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 04 — Streaming -->
+      <section id="streaming" class="mb-5">
+        <p class="text-muted small fw-bold text-uppercase">04 — Streaming</p>
+        <h2 class="mb-3">Plataformas de streaming HiFi</h2>
+        <p class="mb-4">
+          Estas plataformas superan a Spotify porque ofrecen audio lossless
+          real, sin la compresión Ogg Vorbis de 320 kbps que Spotify usa incluso
+          en su tier más alto.
+        </p>
+
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div
+              class="card h-100 shadow-sm tier-best bg-dark text-light border-secondary"
+            >
+              <div class="card-body">
+                <span class="badge bg-warning text-dark mb-1"
+                  >Referencia HiFi</span
+                >
+                <h3 class="card-title h5">Qobuz</h3>
+                <p class="text-secondary small">24bit / 192kHz</p>
+                <p class="card-text small">
+                  El estándar oro del streaming HiFi. Ofrece FLAC hasta
+                  24bit/192kHz en su tier Studio Premier. Biblioteca de más de
+                  100 millones de tracks en Hi-Res con metadatos y booklets
+                  incluidos.
+                </p>
+                <ul class="list-unstyled small">
+                  <li>
+                    <strong>Máx. transmitido:</strong> FLAC 24bit / 192kHz
+                  </li>
+                  <li><strong>Bitrate máx.:</strong> ~9,216 kbps</li>
+                  <li><strong>Formato:</strong> FLAC lossless</li>
+                </ul>
+                <a
+                  href="https://www.qobuz.com"
+                  target="_blank"
+                  class="btn btn-sm btn-outline-light mt-2"
+                  >Visitar Qobuz ↗</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div
+              class="card h-100 shadow-sm tier-best bg-dark text-light border-secondary"
+            >
+              <div class="card-body">
+                <span class="badge bg-warning text-dark mb-1"
+                  >Referencia HiFi</span
+                >
+                <h3 class="card-title h5">Tidal</h3>
+                <p class="text-secondary small">24bit / 192kHz + MQA</p>
+                <p class="card-text small">
+                  TIDAL Max ofrece FLAC lossless y MQA (Master Quality
+                  Authenticated) para streaming. Incluye además Dolby Atmos y
+                  Sony 360 Reality Audio.
+                </p>
+                <ul class="list-unstyled small">
+                  <li>
+                    <strong>Máx. transmitido:</strong> FLAC 24bit / 192kHz
+                  </li>
+                  <li><strong>Bitrate máx.:</strong> ~9,216 kbps</li>
+                  <li><strong>Formatos:</strong> FLAC · MQA · Atmos</li>
+                </ul>
+                <a
+                  href="https://tidal.com"
+                  target="_blank"
+                  class="btn btn-sm btn-outline-light mt-2"
+                  >Visitar Tidal ↗</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div
+              class="card h-100 shadow-sm tier-high bg-dark text-light border-secondary"
+            >
+              <div class="card-body">
+                <span class="badge bg-info text-dark mb-1">Alto HiFi</span>
+                <h3 class="card-title h5">Apple Music</h3>
+                <p class="text-secondary small">24bit / 192kHz (ALAC)</p>
+                <p class="card-text small">
+                  Incluye Lossless y Hi-Res Lossless sin costo adicional usando
+                  ALAC. Requiere DAC externo para sacar el máximo provecho en
+                  auriculares.
+                </p>
+                <ul class="list-unstyled small">
+                  <li>
+                    <strong>Máx. transmitido:</strong> ALAC 24bit / 192kHz
+                  </li>
+                  <li><strong>Bitrate máx.:</strong> ~9,216 kbps</li>
+                  <li><strong>Formatos:</strong> ALAC · Dolby Atmos</li>
+                </ul>
+                <a
+                  href="https://music.apple.com"
+                  target="_blank"
+                  class="btn btn-sm btn-outline-light mt-2"
+                  >Visitar Apple Music ↗</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div
+              class="card h-100 shadow-sm tier-high bg-dark text-light border-secondary"
+            >
+              <div class="card-body">
+                <span class="badge bg-info text-dark mb-1">Alto HiFi</span>
+                <h3 class="card-title h5">Amazon Music</h3>
+                <p class="text-secondary small">24bit / 192kHz (HD)</p>
+                <p class="card-text small">
+                  Amazon Music Unlimited ofrece Ultra HD con FLAC hasta
+                  24bit/192kHz incluido en la suscripción. Biblioteca de más de
+                  100 millones de canciones en HD y espacial.
+                </p>
+                <ul class="list-unstyled small">
+                  <li>
+                    <strong>Máx. transmitido:</strong> FLAC 24bit / 192kHz
+                  </li>
+                  <li><strong>Bitrate máx.:</strong> ~3,730 kbps</li>
+                  <li><strong>Formatos:</strong> FLAC HD · Dolby Atmos</li>
+                </ul>
+                <a
+                  href="https://music.amazon.com"
+                  target="_blank"
+                  class="btn btn-sm btn-outline-light mt-2"
+                  >Visitar Amazon Music ↗</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div
+              class="card h-100 shadow-sm tier-mid bg-dark text-light border-secondary"
+            >
+              <div class="card-body">
+                <span class="badge bg-secondary mb-1">HiFi Estándar</span>
+                <h3 class="card-title h5">Deezer</h3>
+                <p class="text-secondary small">16bit / 44.1kHz (FLAC)</p>
+                <p class="card-text small">
+                  Deezer HiFi transmite en FLAC CD-quality (16bit/44.1kHz),
+                  lossless y superior al MP3. No alcanza el Hi-Res de los
+                  competidores premium, pero es auténticamente sin pérdida.
+                </p>
+                <ul class="list-unstyled small">
+                  <li>
+                    <strong>Máx. transmitido:</strong> FLAC 16bit / 44.1kHz
+                  </li>
+                  <li><strong>Bitrate máx.:</strong> ~1,411 kbps</li>
+                  <li><strong>Formatos:</strong> FLAC CD-quality</li>
+                </ul>
+                <a
+                  href="https://www.deezer.com"
+                  target="_blank"
+                  class="btn btn-sm btn-outline-light mt-2"
+                  >Visitar Deezer ↗</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div
+              class="card h-100 shadow-sm tier-mid bg-dark text-light border-secondary"
+            >
+              <div class="card-body">
+                <span class="badge bg-secondary mb-1">HiFi Estándar</span>
+                <h3 class="card-title h5">YT Music Premium</h3>
+                <p class="text-secondary small">256 kbps AAC</p>
+                <p class="card-text small">
+                  Ofrece AAC a 256 kbps — no es lossless pero supera el MP3
+                  convencional. Su ventaja principal es el acceso a versiones
+                  raras, en vivo y remixes exclusivos.
+                </p>
+                <ul class="list-unstyled small">
+                  <li><strong>Máx. transmitido:</strong> AAC 256 kbps</li>
+                  <li><strong>Bitrate máx.:</strong> 256 kbps</li>
+                  <li><strong>Formatos:</strong> AAC (con pérdida)</li>
+                </ul>
+                <a
+                  href="https://music.youtube.com"
+                  target="_blank"
+                  class="btn btn-sm btn-outline-light mt-2"
+                  >Visitar YT Music ↗</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="alert alert-warning mt-4 d-flex gap-3 align-items-start text-dark"
+        >
+          <span class="fs-4">⚠️</span>
+          <div>
+            <strong style="color: #fff">¿Por qué no Spotify?</strong>
+            <p class="mb-0 small" style="color: #fff">
+              Spotify transmite máximo a
+              <strong>320 kbps Ogg Vorbis</strong> incluso en su plan premium,
+              un formato con pérdida. Aunque anunció "Spotify HiFi" en 2021, a
+              la fecha sigue sin lanzarse oficialmente. Todas las plataformas de
+              arriba superan a Spotify en calidad de audio real.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 — Artículos -->
+      <section id="articulos" class="mb-5">
+        <p class="text-muted small fw-bold text-uppercase">05 — Editorial</p>
+        <h2 class="mb-4">Artículos recientes</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <article
+              class="card h-100 shadow-sm bg-dark text-light border-secondary"
+            >
+              <div class="card-body">
+                <span class="text-muted small fw-bold">01</span>
+                <h3 class="card-title h5 mt-1">¿Necesitas un DAC externo?</h3>
+                <p class="card-text small">
+                  Los conversores digital-analógico determinan en gran medida la
+                  calidad final del sonido. Te explicamos cuándo vale la pena
+                  invertir en uno y qué diferencias reales escucharás.
+                </p>
+                <a
+                  href="#"
+                  class="stretched-link text-decoration-none small fw-bold text-warning"
+                  >Leer artículo →</a
+                >
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article
+              class="card h-100 shadow-sm bg-dark text-light border-secondary"
+            >
+              <div class="card-body">
+                <span class="text-secondary small fw-bold">02</span>
+                <h3 class="card-title h5 mt-1">
+                  Auriculares abiertos vs cerrados
+                </h3>
+                <p class="card-text small">
+                  El tipo de auricular que uses cambia radicalmente la
+                  experiencia en alta fidelidad. Comparamos escenario acústico,
+                  aislamiento, comodidad y precio.
+                </p>
+                <a
+                  href="#"
+                  class="stretched-link text-decoration-none small fw-bold text-warning"
+                  >Leer artículo →</a
+                >
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article
+              class="card h-100 shadow-sm bg-dark text-light border-secondary"
+            >
+              <div class="card-body">
+                <span class="text-muted small fw-bold">03</span>
+                <h3 class="card-title h5 mt-1">
+                  Guía para convertir tu colección a FLAC
+                </h3>
+                <p class="card-text small">
+                  Tienes CDs en casa y quieres digitalizarlos sin perder
+                  calidad. Te enseñamos el proceso completo con EAC y dBpoweramp
+                  para obtener copias perfectas.
+                </p>
+                <a
+                  href="#"
+                  class="stretched-link text-decoration-none small fw-bold text-warning"
+                  >Leer artículo →</a
+                >
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article
+              class="card h-100 shadow-sm bg-dark text-light border-secondary"
+            >
+              <div class="card-body">
+                <span class="text-muted small fw-bold">04</span>
+                <h3 class="card-title h5 mt-1">
+                  HDtracks: la tienda de referencia HiFi
+                </h3>
+                <p class="card-text small">
+                  HDtracks lleva más de 15 años siendo el marketplace líder para
+                  comprar música en alta resolución. Analizamos su catálogo,
+                  precios y qué esperar de cada descarga.
+                </p>
+                <a
+                  href="https://www.hdtracks.com"
+                  target="_blank"
+                  class="stretched-link text-decoration-none small fw-bold text-warning"
+                  >Visitar HDtracks ↗</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="bg-dark border-top border-secondary py-4 text-light">
+      <div class="container">
+        <h5 class="mb-3 text-light">Recursos útiles</h5>
+        <ul class="list-unstyled d-flex flex-wrap gap-3 mb-0">
+          <li>
+            <a
+              href="https://www.hdtracks.com"
+              target="_blank"
+              class="text-secondary"
+              >HDtracks — Tienda HiFi</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.qobuz.com"
+              target="_blank"
+              class="text-secondary"
+              >Qobuz — Streaming HiFi</a
+            >
+          </li>
+          <li>
+            <a href="https://tidal.com" target="_blank" class="text-secondary"
+              >Tidal — Audio lossless</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.audacityteam.org"
+              target="_blank"
+              class="text-secondary"
+              >Audacity — Editor de audio</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://xiph.org/flac/"
+              target="_blank"
+              class="text-secondary"
+              >FLAC — Sitio oficial</a
+            >
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <footer class="bg-dark text-white py-4 mt-4">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h5>🎵 HiFi Sounds</h5>
+            <p class="text-secondary small mb-0">
+              Blog sobre música de alta fidelidad. Contenido educativo sobre
+              audio lossless y equipos de escucha.
+            </p>
+          </div>
+          <div class="col-md-3">
+            <h6>Navegación</h6>
+            <ul class="list-unstyled small">
+              <li>
+                <a href="#que-es" class="text-secondary">¿Qué es HiFi?</a>
+              </li>
+              <li><a href="#formatos" class="text-secondary">Formatos</a></li>
+              <li>
+                <a href="#reproductor" class="text-secondary">Reproductor</a>
+              </li>
+              <li><a href="#streaming" class="text-secondary">Streaming</a></li>
+              <li><a href="#articulos" class="text-secondary">Artículos</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h6>Plataformas</h6>
+            <ul class="list-unstyled small">
+              <li>
+                <a
+                  href="https://www.qobuz.com"
+                  target="_blank"
+                  class="text-secondary"
+                  >Qobuz</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://tidal.com"
+                  target="_blank"
+                  class="text-secondary"
+                  >Tidal</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://music.apple.com"
+                  target="_blank"
+                  class="text-secondary"
+                  >Apple Music</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://music.amazon.com"
+                  target="_blank"
+                  class="text-secondary"
+                  >Amazon Music</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr class="border-secondary mt-4" />
+        <p class="text-secondary small mb-0 text-center">
+          © 2026 Ángel Jesús Romero Pérez.
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
